@@ -1,0 +1,13 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background: radial-gradient(circle at center, #0a0a1f, #020210 80%);
+    font-family: 'Space Grotesk', sans-serif;
+  }
+  
+  #canvas-container {
+    position: fixed;
+    inset: 0;
+  }
+  
